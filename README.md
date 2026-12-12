@@ -4,43 +4,16 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=I+ship+LLM+systems+where+the+customer+is;RAG+%C2%B7+Agents+%C2%B7+Agentic+SDLC;Full-Stack+from+React+to+.NET+and+FastAPI;Data+pipelines+that+feed+the+AI;Discovery+%E2%86%92+delivery+%E2%86%92+production)](https://github.com/paulocymbaum)
 
-<div align="left">
-
 </div>
 
-### 👤 Forward-deployed AI engineer
+## What I do, end to end
 
-**Full-stack** and **data engineering** range · São Paulo, GMT-3
+- 🤖 **Applied AI** — RAG & multi-agent pipelines in production, plus the *harness* around them: **eval gates**, CI/CD quality gates and CLI tooling. Honest, fast and boring to operate.
+- 🧩 **Full-stack** — **React/Flutter** in front, **C#/.NET & FastAPI** behind, **PostgreSQL & Supabase** underneath, shipped with the tests and CI/CD that keep them shipping.
+- 🗄️ **Data engineering** — ETL on Docker/K8s; vector and structured data feeding the AI.
+- 🔁 **End-to-end** — product **discovery** → **delivery** → **production**: PRD, pricing and MVP decisions informed by the usability and analytics data the product collects in the wild. At Yapper, product changes I could measure cut **churn by 50%**.
 
-### 🤖 [AI] — applied AI in production
-
-RAG & multi-agent pipelines — plus the *harness* around them: **eval gates**, CI/CD quality gates, CLI tooling.
-
-Honest, fast and boring to operate.
-
-### 🧩 [FULL-STACK] — features end to end
-
-**React/Flutter** in front · **C#/.NET & FastAPI** behind · **PostgreSQL & Supabase** underneath.
-
-Shipped with the tests and CI/CD that keep them shipping.
-
-### 🗄️ [DATA-ENG] — data that feeds the AI
-
-ETL on **Docker/K8s** · vector and structured data.
-
-### 🔁 [END-TO-END] — discovery → delivery → production
-
-PRD, pricing and MVP decisions informed by the **usability and analytics data** the product collects in the wild.
-
-At Yapper, product changes I could measure cut **churn by 50%**.
-
-### 🏆 [PROOF]
-
-*"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded.
-
-Now: AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**.
-
-</div>
+> 🏆 *"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded · now AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**
 
 ## What I'm shipping right now
 
