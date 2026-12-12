@@ -8,25 +8,37 @@
 
 </div>
 
-> 👤 **Forward-deployed AI engineer** —
-> with **full-stack** and **data engineering** range · São Paulo, GMT-3
->
-> 🤖 **[AI]** RAG & multi-agent pipelines in production —
-> plus the *harness* around them: **eval gates**, CI/CD quality gates, CLI tooling.
-> Honest, fast and boring to operate.
->
-> 🧩 **[FULL-STACK]** **React/Flutter** in front · **C#/.NET & FastAPI** behind ·
-> **PostgreSQL & Supabase** underneath — shipped with the tests and CI/CD that keep them shipping.
->
-> 🗄️ **[DATA-ENG]** ETL on Docker/K8s ·
-> vector and structured data feeding the AI.
->
-> 🔁 **[END-TO-END]** Product **discovery** → **delivery** → **production**:
-> PRD, pricing and MVP decisions informed by the usability and analytics data
-> the product collects in the wild — at Yapper, product changes I could measure cut churn by 50%.
->
-> 🏆 **[PROOF]** *"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded ·
-> now: AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**
+### 👤 Forward-deployed AI engineer
+
+**Full-stack** and **data engineering** range · São Paulo, GMT-3
+
+### 🤖 [AI] — applied AI in production
+
+RAG & multi-agent pipelines — plus the *harness* around them: **eval gates**, CI/CD quality gates, CLI tooling.
+
+Honest, fast and boring to operate.
+
+### 🧩 [FULL-STACK] — features end to end
+
+**React/Flutter** in front · **C#/.NET & FastAPI** behind · **PostgreSQL & Supabase** underneath.
+
+Shipped with the tests and CI/CD that keep them shipping.
+
+### 🗄️ [DATA-ENG] — data that feeds the AI
+
+ETL on **Docker/K8s** · vector and structured data.
+
+### 🔁 [END-TO-END] — discovery → delivery → production
+
+PRD, pricing and MVP decisions informed by the **usability and analytics data** the product collects in the wild.
+
+At Yapper, product changes I could measure cut **churn by 50%**.
+
+### 🏆 [PROOF]
+
+*"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded.
+
+Now: AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**.
 
 </div>
 
