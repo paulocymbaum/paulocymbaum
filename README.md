@@ -2,21 +2,31 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Paulo%20Sasaki%20Cymbaum&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Full-Stack%20%C2%B7%20Data%20Engineering&descSize=18&descAlignY=72" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=I+ship+LLM+systems+where+the+customer+is;RAG+%C2%B7+Agents+%C2%B7+Agentic+SDLC;Full-Stack+from+React+to+.NET+and+FastAPI;Data+pipelines+that+feed+the+AI)](https://github.com/paulocymbaum)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=I+ship+LLM+systems+where+the+customer+is;RAG+%C2%B7+Agents+%C2%B7+Agentic+SDLC;Full-Stack+from+React+to+.NET+and+FastAPI;Data+pipelines+that+feed+the+AI;Discovery+%E2%86%92+delivery+%E2%86%92+production)](https://github.com/paulocymbaum)
 
 <div align="left">
 
 </div>
 
-> 👤 **Forward-deployed AI engineer** — with **full-stack** and **data engineering** range · São Paulo, GMT-3
+> 👤 **Forward-deployed AI engineer** —
+> with **full-stack** and **data engineering** range · São Paulo, GMT-3
 >
-> 🤖 **[AI]** RAG & multi-agent pipelines in production — plus the *harness* around them: **eval gates**, CI/CD quality gates and CLI tooling that keep AI-assisted delivery honest, fast and boring to operate.
+> 🤖 **[AI]** RAG & multi-agent pipelines in production —
+> plus the *harness* around them: **eval gates**, CI/CD quality gates, CLI tooling.
+> Honest, fast and boring to operate.
 >
-> 🧩 **[FULL-STACK]** Features end to end: **React/Flutter** in front, **C#/.NET and FastAPI** behind, **PostgreSQL & Supabase** underneath — with the tests and CI/CD that keep them shipping.
+> 🧩 **[FULL-STACK]** **React/Flutter** in front · **C#/.NET & FastAPI** behind ·
+> **PostgreSQL & Supabase** underneath — shipped with the tests and CI/CD that keep them shipping.
 >
-> 🗄️ **[DATA-ENG]** ETL on Docker/K8s · vector and structured data feeding the AI.
+> 🗄️ **[DATA-ENG]** ETL on Docker/K8s ·
+> vector and structured data feeding the AI.
 >
-> 🏆 **[PROOF]** *"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded · now: AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**
+> 🔁 **[END-TO-END]** Product **discovery** → **delivery** → **production**:
+> PRD, pricing and MVP decisions informed by the usability and analytics data
+> the product collects in the wild — at Yapper, product changes I could measure cut churn by 50%.
+>
+> 🏆 **[PROOF]** *"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded ·
+> now: AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**
 
 </div>
 
@@ -83,19 +93,20 @@
   <a href="https://tailwindcss.com/" target="_blank"><img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /></a>
 </p>
 
-<h3 align="left">Cloud, DevOps & Delivery</h3>
+<h3 align="left">Cloud, CI/CD & DevOps</h3>
 <p align="left">
   <a href="https://cloud.google.com/" target="_blank"><img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /></a>
-  <a href="https://docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a>
+  <a href="https://github.com/features/actions" target="_blank"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a>
   <a href="https://kubernetes.io/" target="_blank"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
   <a href="https://www.terraform.io/" target="_blank"><img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" /></a>
-  <a href="https://github.com/features/actions" target="_blank"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
+  <a href="https://vercel.com/" target="_blank"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /></a>
 </p>
 
 ## How I work
 
-I don't just write code; I design the system and the delivery flow around it — eval gates where defects are born, CI/CD that keeps AI-assisted delivery honest, and documentation people actually read. A decade of teaching (Physics and English in Australia 🇦🇺 and Brazil) means I explain complex systems to developers, directors and users in equal measure.
+I don't just write code — I own the whole line from **product discovery to production**: the PRD and pricing decisions, the full-stack delivery with tests and CI/CD, and the analytics and usability data coming back from production that drive the next iteration. Eval gates where defects are born, CI/CD that keeps AI-assisted delivery honest, documentation people actually read. A decade of teaching (Physics and English in Australia 🇦🇺 and Brazil) means I explain complex systems to developers, directors and users in equal measure.
 
 <div align="center">
 
