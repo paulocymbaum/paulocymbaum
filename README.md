@@ -10,27 +10,21 @@
 
 ```text
 $> whoami
-   paulo.cymbaum — forward-deployed AI engineer with full-stack
-   and data engineering range (São Paulo, GMT-3)
+   forward-deployed AI engineer
+   with full-stack + data range
+   São Paulo, GMT-3
 
 $> cat /etc/profile
-   AI engineer: RAG and multi-agent pipelines (LangChain, LangGraph,
-   MCP, Qdrant) that reach production — plus the harness around them
-   (eval gates, CI/CD quality gates, CLI tooling) so AI-assisted
-   delivery stays honest, fast and boring to operate.
-
-   Full-stack: features end to end — React and TypeScript or Flutter
-   in front, C#/.NET and FastAPI behind, PostgreSQL and Supabase
-   underneath, shipped with the tests and CI/CD to keep them shipping.
-
-   Data engineering: ETL pipelines on Docker and Kubernetes, vector
-   and structured data feeding the AI — the Gmail engine above
-   validated at 100% accuracy over a 1,305-sample corpus.
+   [AI]         RAG & multi-agent pipelines in production
+                + the harness: eval gates, CI/CD, CLI
+   [FULL-STACK] React/Flutter front · C#/.NET, FastAPI
+                back · PostgreSQL & Supabase underneath
+   [DATA-ENG]   ETL on Docker/K8s · vector + structured
+                data feeding the AI
 
 $> tail -1 reputation.log
-   "lesson generation went from hours to seconds" — Yapper, the
-   EdTech SaaS I co-founded · now rolling out AI-as-Infrastructure
-   for 8 squads at Equifax | Boa Vista
+   "hours to seconds" — Yapper, my EdTech SaaS
+   now: AI-as-Infrastructure, 8 squads @ Equifax
 ```
 
 </div>
