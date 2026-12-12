@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Paulo%20Sasaki%20Cymbaum&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Forward-deployed%20AI%20Engineer&descSize=18&descAlignY=72" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Paulo%20Sasaki%20Cymbaum&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Full-Stack%20%C2%B7%20Data%20Engineering&descSize=18&descAlignY=72" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=I+ship+LLM+systems+where+the+customer+is;RAG+%C2%B7+Agents+%C2%B7+Agentic+SDLC;And+the+delivery+flow+around+them)](https://github.com/paulocymbaum)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=I+ship+LLM+systems+where+the+customer+is;RAG+%C2%B7+Agents+%C2%B7+Agentic+SDLC;Full-Stack+from+React+to+.NET+and+FastAPI;Data+pipelines+that+feed+the+AI)](https://github.com/paulocymbaum)
 
 <div align="left">
 
@@ -10,13 +10,22 @@
 
 ```text
 $> whoami
-   paulo.cymbaum — forward-deployed AI engineer (São Paulo, GMT-3)
+   paulo.cymbaum — forward-deployed AI engineer with full-stack
+   and data engineering range (São Paulo, GMT-3)
 
 $> cat /etc/profile
-   I build the applied-AI layer of real products: RAG and multi-agent
-   pipelines that reach production — and the harness around them
+   AI engineer: RAG and multi-agent pipelines (LangChain, LangGraph,
+   MCP, Qdrant) that reach production — plus the harness around them
    (eval gates, CI/CD quality gates, CLI tooling) so AI-assisted
    delivery stays honest, fast and boring to operate.
+
+   Full-stack: features end to end — React and TypeScript or Flutter
+   in front, C#/.NET and FastAPI behind, PostgreSQL and Supabase
+   underneath, shipped with the tests and CI/CD to keep them shipping.
+
+   Data engineering: ETL pipelines on Docker and Kubernetes, vector
+   and structured data feeding the AI — the Gmail engine above
+   validated at 100% accuracy over a 1,305-sample corpus.
 
 $> tail -1 reputation.log
    "lesson generation went from hours to seconds" — Yapper, the
@@ -121,7 +130,7 @@ I don't just write code; I design the system and the delivery flow around it —
 
 **📍 São Paulo, Brazil (GMT-3) · Native-level English (TOEFL iBT 102/120) · Remote-first**
 
-Open to AI engineering and forward-deployed roles — [let's talk](mailto:paulo.cymbaum@gmail.com).
+Open to AI engineering, full-stack and data engineering roles — [let's talk](mailto:paulo.cymbaum@gmail.com).
 
 <div align="center">
 
