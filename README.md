@@ -8,24 +8,15 @@
 
 </div>
 
-```text
-$> whoami
-   forward-deployed AI engineer
-   with full-stack + data range
-   São Paulo, GMT-3
-
-$> cat /etc/profile
-   [AI]         RAG & multi-agent pipelines in production
-                + the harness: eval gates, CI/CD, CLI
-   [FULL-STACK] React/Flutter front · C#/.NET, FastAPI
-                back · PostgreSQL & Supabase underneath
-   [DATA-ENG]   ETL on Docker/K8s · vector + structured
-                data feeding the AI
-
-$> tail -1 reputation.log
-   "hours to seconds" — Yapper, my EdTech SaaS
-   now: AI-as-Infrastructure, 8 squads @ Equifax
-```
+> 👤 **Forward-deployed AI engineer** — with **full-stack** and **data engineering** range · São Paulo, GMT-3
+>
+> 🤖 **[AI]** RAG & multi-agent pipelines in production — plus the *harness* around them: **eval gates**, CI/CD quality gates and CLI tooling that keep AI-assisted delivery honest, fast and boring to operate.
+>
+> 🧩 **[FULL-STACK]** Features end to end: **React/Flutter** in front, **C#/.NET and FastAPI** behind, **PostgreSQL & Supabase** underneath — with the tests and CI/CD that keep them shipping.
+>
+> 🗄️ **[DATA-ENG]** ETL on Docker/K8s · vector and structured data feeding the AI.
+>
+> 🏆 **[PROOF]** *"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded · now: AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**
 
 </div>
 
