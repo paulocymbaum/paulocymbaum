@@ -116,7 +116,7 @@ Open to AI engineering, full-stack and data engineering roles — [let's talk](m
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/paulosasakicymbaum)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-1f2937?style=for-the-badge&logo=vercel&logoColor=white)]([https://paulocymbaum.github.io/portfolio-cv/](https://pcymbaum-fullstack.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/-Portfolio-1f2937?style=for-the-badge&logo=vercel&logoColor=white)]([https://paulocymbaum.github.io/portfolio-cv/](https://pcymbaum-fullstack.vercel.app)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulo.cymbaum@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=paulocymbaum&label=Profile%20Views&color=0e75b6&style=flat" alt="paulocymbaum" />
