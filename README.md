@@ -4,6 +4,26 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=I+ship+LLM+systems+where+the+customer+is;RAG+%C2%B7+Agents+%C2%B7+Agentic+SDLC;And+the+delivery+flow+around+them)](https://github.com/paulocymbaum)
 
+<div align="left">
+
+</div>
+
+```text
+$> whoami
+   paulo.cymbaum — forward-deployed AI engineer (São Paulo, GMT-3)
+
+$> cat /etc/profile
+   I build the applied-AI layer of real products: RAG and multi-agent
+   pipelines that reach production — and the harness around them
+   (eval gates, CI/CD quality gates, CLI tooling) so AI-assisted
+   delivery stays honest, fast and boring to operate.
+
+$> tail -1 reputation.log
+   "lesson generation went from hours to seconds" — Yapper, the
+   EdTech SaaS I co-founded · now rolling out AI-as-Infrastructure
+   for 8 squads at Equifax | Boa Vista
+```
+
 </div>
 
 ## What I'm shipping right now
