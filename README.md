@@ -11,7 +11,7 @@
 - 🤖 **Applied AI** — RAG & multi-agent pipelines in production, plus the *harness* around them: **eval gates**, CI/CD quality gates and CLI tooling. Honest, fast and boring to operate.
 - 🧩 **Full-stack** — **React/Flutter** in front, **C#/.NET & FastAPI** behind, **PostgreSQL & Supabase** underneath, shipped with the tests and CI/CD that keep them shipping.
 - 🗄️ **Data engineering** — ETL on Docker/K8s; vector and structured data feeding the AI.
-- 🔁 **End-to-end** — product **discovery** → **delivery** → **production**: PRD, pricing and MVP decisions informed by the usability and analytics data the product collects in the wild. At Yapper, product changes I could measure cut **churn by 50%**.
+- 🔁 **End-to-end** — product **discovery** → **delivery** → **production**: PRD, pricing and MVP decisions informed by the usability and analytics data the product collects in the wild. At Yapper, product changes I could measure cut **churn by 58%** (lifetime measured in my own Python CRM).
 
 > 🏆 *"Lesson generation went from hours to seconds"* — **Yapper**, the EdTech SaaS I co-founded · now AI-as-Infrastructure for **8 squads at Equifax | Boa Vista**
 
@@ -25,7 +25,7 @@
 
 | Where | What I did |
 |---|---|
-| **Yapper** (EdTech SaaS I co-founded) | RAG and LangChain/LangGraph pipelines in production for years — **lesson generation went from hours to seconds** — with LLM routing across OpenAI, Claude, Gemini and Groq, evaluation harnesses, and Supabase + Edge Functions + PostgreSQL underneath. |
+| **Yapper** (EdTech SaaS I co-founded) | RAG and LangChain/LangGraph pipelines in production for years — **lesson generation went from hours to seconds** — with LLM routing across OpenAI, Claude, Gemini and Groq, evaluation harnesses, and Supabase + Edge Functions + PostgreSQL underneath. **Piloted at my own school with 20 active students** (55 across its history), **5 to 15 AI-generated lessons per week** across topics and CEFR levels. |
 | **Fourmakers** (Foursys group) | Created and owned the **coding-harness architecture** for the whole frontend team — **2x+ code output** on live production code — plus HR ERP features and API contract tests. |
 | **Equifax \| Boa Vista** | Rolled out the agentic CI/CD flow across 8 squads — fewer vulnerabilities, less technical debt, adoption from developers to directors. |
 
